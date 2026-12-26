@@ -1,5 +1,9 @@
 # ticit
 
+> **Ticit is archived.** For circuit sampling, use [Clifft](https://github.com/unitaryfoundation/clifft)
+> or [SymFT](https://github.com/haoliri0/SOFT). For interactive simulation, use
+> `TableauSimulator` in [`bloq_sim`](https://github.com/inmzhang/bloq/tree/main/bloq_sim).
+
 Ticit is a pure-Rust implementation of [SymFT](https://arxiv.org/abs/2607.28600) with CPU and an experimental CUDA backend utilizing [cutile-rs](https://github.com/NVlabs/cutile-rs), plus a stim-like procedural [`TableauSimulator`](https://docs.rs/ticit/latest/ticit/tableau_simulator/struct.TableauSimulator.html) for Clifford + T circuits.
 
 ## Installation
